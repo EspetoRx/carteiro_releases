@@ -17,4 +17,4 @@ Cliente de APIs desktop e web inicial, construído com Vue 3 e Tauri 2.
 - Documentação e relatórios de testes reorganizados e atualizados.
 
 O detalhamento completo desta versão e o histórico anterior estão em
-[docs/releases_notes](./releases_notes/index.md).
+[docs/releases_notes](./docs/releases_notes/index.md).
